@@ -1,0 +1,9 @@
+{
+  "crew": 6,
+  "days": 500,
+  "radius_m": 10,
+  "shield_m": 2,
+  "isru_water": 22,
+  "isru_o2": 5,
+  "solar_kw": 80
+}
